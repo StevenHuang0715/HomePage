@@ -18,7 +18,7 @@ const projects = [
   {
     name: "Finance Dashboard",
     description: "財務資訊與資料視覺化儀表板。",
-    url: "https://github.com/StevenHuang0715/finance-dashboard",
+    url: "https://finance-dashboard-weld-nu.vercel.app/",
     tag: "財務工具",
     accent: "#16867a",
     icon: "F",
