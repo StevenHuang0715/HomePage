@@ -7,6 +7,30 @@ const projects = [
     accent: "#4f66dd",
     icon: "W",
   },
+  {
+    name: "TrendDash",
+    description: "每日熱門趨勢與動態儀表板。",
+    url: "https://stevenhuang0715.github.io/TrendDash/",
+    tag: "資訊儀表板",
+    accent: "#e457a8",
+    icon: "T",
+  },
+  {
+    name: "Finance Dashboard",
+    description: "財務資訊與資料視覺化儀表板。",
+    url: "https://github.com/StevenHuang0715/finance-dashboard",
+    tag: "財務工具",
+    accent: "#16867a",
+    icon: "F",
+  },
+  {
+    name: "Listen English",
+    description: "英文經典書籍朗讀、雙語播放與書架管理。",
+    url: "https://stevenhuang0715.github.io/listen-english/",
+    tag: "學習工具",
+    accent: "#d77828",
+    icon: "L",
+  },
 ];
 
 const grid = document.querySelector("#projectGrid");
